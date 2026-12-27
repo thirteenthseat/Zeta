@@ -29,7 +29,7 @@ The optional active-section indicator uses a small local script; **Zeta does not
 Clone the repository:
 
 ~~~sh
-git clone https://github.com/sempitern0/Zeta.git
+git clone https://github.com/thirteenthseat/Zeta.git
 cd Zeta
 ~~~
 

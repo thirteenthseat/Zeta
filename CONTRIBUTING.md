@@ -28,7 +28,7 @@ Feature suggestions are always welcome! Please open an issue outlining:
 ### 3. Submitting Pull Requests
 
 1. **Fork the Repository**:
-   Fork `sempitern0/bash-cli-starter` to your own GitHub account.
+   Fork `thirteenthseat/bash-cli-starter` to your own GitHub account.
 
 2. **Clone and Initialize**:
 
@@ -58,6 +58,6 @@ Feature suggestions are always welcome! Please open an issue outlining:
    ```
 
 6. **Open a Pull Request**:
-   Submit your PR against the `main` branch of `sempitern0/bash-cli-starter`.
+   Submit your PR against the `main` branch of `thirteenthseat/bash-cli-starter`.
 
 Thank you for your help!

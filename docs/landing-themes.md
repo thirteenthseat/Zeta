@@ -26,7 +26,7 @@ Create `sites/my-site/landing.yaml`:
 landing:
   eyebrow: "Open-source Godot tools"
   primary_label: "Explore on GitHub"
-  primary_url: "https://github.com/Dragonboon"
+  primary_url: "https://github.com/thirteenthseat"
   secondary_label: "Projects"
   secondary_url: "#updates"
   hero_image: "assets/hero.webp"
@@ -44,7 +44,7 @@ Give a project's Markdown article an `external_url` to link its card directly to
 title: "Nucleus"
 description: "Tools for Godot."
 date: "2026-10-12"
-external_url: "https://github.com/Dragonboon/Nucleus"
+external_url: "https://github.com/thirteenthseat/Nucleus"
 ---
 
 # Nucleus

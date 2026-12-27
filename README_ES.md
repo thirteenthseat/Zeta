@@ -29,7 +29,7 @@ El indicador opcional de la sección activa utiliza un pequeño script local; **
 Clona el repositorio:
 
 ~~~sh
-git clone https://github.com/sempitern0/Zeta.git
+git clone https://github.com/thirteenthseat/Zeta.git
 cd Zeta
 ~~~
 

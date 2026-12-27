@@ -14,8 +14,8 @@ We actively maintain and apply security patches to the following versions of `ba
 If you discover a security vulnerability within `bash-cli-starter`, please follow these steps:
 
 1. **Do NOT open a public issue.**
-2. Report the vulnerability privately via [GitHub Security Advisories](https://github.com/sempitern0/bash-cli-starter/security/advisories/new).
-3. Alternatively, reach out directly to **@sempitern0** on GitHub.
+2. Report the vulnerability privately via [GitHub Security Advisories](https://github.com/thirteenthseat/bash-cli-starter/security/advisories/new).
+3. Alternatively, reach out directly to **@thirteenthseat** on GitHub.
 
 ### What to Include in Your Report
 
